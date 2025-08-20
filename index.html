@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Home • Nova Creative Studio</title>
+<meta name="description" content="A sleek, responsive multipage website template ready for production." />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<script defer src="js/main.js"></script>
+
+</head>
+<body>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Go to Home">Nova Creative Studio</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" role="navigation" aria-label="Primary">
+      <ul>
+        <li><a data-nav href="index.html">Home</a></li>
+        <li><a data-nav href="about.html">About</a></li>
+        <li><a data-nav href="services.html">Services</a></li>
+        <li><a data-nav href="gallery.html">Gallery</a></li>
+        <li><a data-nav href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container">
+  <section class="hero animate-in">
+    <div class="hero-text">
+      <h1>Build. Launch. Grow.</h1>
+      <p>Welcome to Nova Creative Studio — a clean template you can customize for your final project. Responsive, accessible, and fast.</p>
+      <div class="cta">
+        <a class="btn" href="services.html">Explore Services</a>
+        <a class="btn btn-ghost" href="gallery.html">See Gallery</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="images/hero-placeholder.svg" alt="Abstract shapes representing creativity and code" />
+    </div>
+  </section>
+
+  <section class="features grid-3 animate-in">
+    <article class="card">
+      <h3>Semantic HTML5</h3>
+      <p>Clean structure with landmarks and accessible components.</p>
+    </article>
+    <article class="card">
+      <h3>Responsive CSS</h3>
+      <p>Fluid layouts, modern CSS, and mobile-first design.</p>
+    </article>
+    <article class="card">
+      <h3>Interactive JS</h3>
+      <p>Menu toggle, form validation, scroll animations, and a lightbox.</p>
+    </article>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <div>
+      <h3>Nova Creative Studio</h3>
+      <p>Designing delightful web experiences. Clean code, human-centered design, and measurable results.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <form class="newsletter" id="newsletter" novalidate>
+      <label for="nl-email">Join our newsletter</label>
+      <div class="row">
+        <input id="nl-email" name="email" type="email" placeholder="you@example.com" required />
+        <button type="submit">Subscribe</button>
+      </div>
+      <p class="form-msg" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="container tinyprint">
+    <p>&copy; 2025 Nelson Kemboi software engineer. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

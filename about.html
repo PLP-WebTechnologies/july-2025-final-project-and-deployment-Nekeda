@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About • Nova Creative Studio</title>
+<meta name="description" content="Learn about our mission, values, and approach." />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<script defer src="js/main.js"></script>
+
+</head>
+<body>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Go to Home">Nova Creative Studio</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" role="navigation" aria-label="Primary">
+      <ul>
+        <li><a data-nav href="index.html">Home</a></li>
+        <li><a data-nav href="about.html">About</a></li>
+        <li><a data-nav href="services.html">Services</a></li>
+        <li><a data-nav href="gallery.html">Gallery</a></li>
+        <li><a data-nav href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container">
+  <section class="page-header animate-in">
+    <h1>About Us</h1>
+    <p>We craft user-centered websites using modern web standards.</p>
+  </section>
+
+  <section class="grid-2 animate-in">
+    <div>
+      <h2>Our Philosophy</h2>
+      <p>Design should be inclusive, performance-focused, and delightful. We build with progressive enhancement and accessible patterns.</p>
+      <ul class="checklist">
+        <li>Accessibility as a core feature</li>
+        <li>Performance-first mindset</li>
+        <li>Maintainable, documented code</li>
+      </ul>
+    </div>
+    <aside class="card">
+      <h3>Quick Facts</h3>
+      <dl class="facts">
+        <dt>Founded</dt><dd>2025</dd>
+        <dt>Focus</dt><dd>Web Design & Development</dd>
+        <dt>Stack</dt><dd>HTML5, CSS3, JavaScript</dd>
+      </dl>
+    </aside>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <div>
+      <h3>Nova Creative Studio</h3>
+      <p>Designing delightful web experiences. Clean code, human-centered design, and measurable results.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <form class="newsletter" id="newsletter" novalidate>
+      <label for="nl-email">Join our newsletter</label>
+      <div class="row">
+        <input id="nl-email" name="email" type="email" placeholder="you@example.com" required />
+        <button type="submit">Subscribe</button>
+      </div>
+      <p class="form-msg" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="container tinyprint">
+    <p>&copy; 2025 Nelson Kemboi software engineer. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

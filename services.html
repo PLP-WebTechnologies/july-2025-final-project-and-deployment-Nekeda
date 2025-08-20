@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Services • Nova Creative Studio</title>
+<meta name="description" content="Services we provide to help you succeed online." />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<script defer src="js/main.js"></script>
+
+</head>
+<body>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="Go to Home">Nova Creative Studio</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav id="site-nav" class="site-nav" role="navigation" aria-label="Primary">
+      <ul>
+        <li><a data-nav href="index.html">Home</a></li>
+        <li><a data-nav href="about.html">About</a></li>
+        <li><a data-nav href="services.html">Services</a></li>
+        <li><a data-nav href="gallery.html">Gallery</a></li>
+        <li><a data-nav href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container">
+  <section class="page-header animate-in">
+    <h1>Services</h1>
+    <p>From strategy to launch, we deliver end‑to‑end solutions.</p>
+  </section>
+
+  <section class="grid-3 animate-in">
+    <article class="card service">
+      <h3>Website Design</h3>
+      <p>Responsive layouts, brand-aligned UI, and UX best practices.</p>
+      <button class="btn small" data-quote="Website Design">Get a Quote</button>
+    </article>
+    <article class="card service">
+      <h3>Frontend Development</h3>
+      <p>Clean, semantic code with accessibility and performance in mind.</p>
+      <button class="btn small" data-quote="Frontend Development">Get a Quote</button>
+    </article>
+    <article class="card service">
+      <h3>Site Optimization</h3>
+      <p>Improve speed, SEO, and conversion with measurable wins.</p>
+      <button class="btn small" data-quote="Site Optimization">Get a Quote</button>
+    </article>
+  </section>
+
+  <dialog id="quoteDialog" aria-labelledby="quoteTitle">
+    <form method="dialog" class="dialog-card">
+      <h3 id="quoteTitle">Request a Quote</h3>
+      <p class="dialog-service">Service: <span id="quoteService">—</span></p>
+      <label for="q-name">Name</label>
+      <input id="q-name" name="name" required />
+      <label for="q-email">Email</label>
+      <input id="q-email" name="email" type="email" required />
+      <menu class="dialog-actions">
+        <button value="cancel" class="btn btn-ghost">Cancel</button>
+        <button value="submit" class="btn">Send</button>
+      </menu>
+      <p class="form-msg" aria-live="polite"></p>
+    </form>
+  </dialog>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <div>
+      <h3>Nova Creative Studio</h3>
+      <p>Designing delightful web experiences. Clean code, human-centered design, and measurable results.</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <form class="newsletter" id="newsletter" novalidate>
+      <label for="nl-email">Join our newsletter</label>
+      <div class="row">
+        <input id="nl-email" name="email" type="email" placeholder="you@example.com" required />
+        <button type="submit">Subscribe</button>
+      </div>
+      <p class="form-msg" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="container tinyprint">
+    <p>&copy; 2025 Nelson Kemboi software engineer. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
